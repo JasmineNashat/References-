@@ -71,6 +71,49 @@ Existing studies examine Pleurotus–Bacillus interactions in liquid-media pollu
 
 ---
 
+## Additional References & International Standards
+
+### Poly-Cotton Waste & Biodegradation Context
+8. **Grover, T., Wang, L., Nayak, R., Padhye, R., & Khandual, A. (2025).** Sustainable strategies for the valorization of cotton and cotton blended waste: pathways to circular economy. *Cellulose*, 32, 4077–4100.  
+   * **DOI:** https://doi.org/10.1007/s10570-025-06524-9
+
+9. **Periyasamy, A. P., Seppälä, H., Määttänen, M., & Harlin, A. (2026).** Recent advances in recycling polyester–cotton blended textiles: Review. *Textiles*, 6(3), 92.  
+   * **DOI:** https://doi.org/10.3390/textiles6030092
+
+10. **Rosini, E., La Rocca, J., Loro, C., Broggini, G., & Pollegioni, L. (2026).** Depolymerization of polycotton-blended fabrics: Challenges and opportunities. *ChemSusChem*, 19(1), e202502002.  
+    * **DOI:** https://doi.org/10.1002/cssc.202502002
+
+11. **Ríos, F., Tapia-Navarro, C., Martínez-Gallegos, J. F., Lechuga, M., & Fernández-Serrano, M. (2025).** Joint aerobic biodegradation of synthetic and natural textile microfibers and laundry surfactants. *Journal of Hazardous Materials*, 482, 136619.  
+    * **DOI:** https://doi.org/10.1016/j.jhazmat.2024.136619
+
+### Fungal & Bacterial Biodegradation
+12. **Fletcher, I. A. (2025).** Evaluating *Pleurotus ostreatus* growth for upcycling textile waste from the fashion industry. *Frontiers in Sustainability*, 6, 1522527.  
+    * **DOI:** https://doi.org/10.3389/frsus.2025.1522527
+
+13. **Lipka, N., Marzec, K., Bańcer, K., Głowacki, A., & Kaca, W. (2026).** Valorization of textile waste through biodegradation, fruiting body production, and mycelium composite formation by *Pleurotus ostreatus*. *Frontiers in Bioengineering and Biotechnology*, 14, 1907544.  
+    * **DOI:** https://doi.org/10.3389/fbioe.2026.1907544
+
+14. **Freeman, A., Glover, J., Interlandi, P., & Lawrie, A. C. (2024).** Improving textile waste biodegradation through fungal inoculation. *Cleaner Waste Systems*, 9, 100163.  
+    * **DOI:** https://doi.org/10.1016/j.clwas.2024.100163
+
+15. **Fouda, A., Alshallash, K. S., Atta, H. M., El Gamal, M. S., Bakry, M. M., Alawam, A. S., & Salem, S. S. (2024).** Synthesis, optimization, and characterization of cellulase enzyme obtained from thermotolerant *Bacillus subtilis* F3: An insight into cotton fabric polishing activity. *Journal of Microbiology and Biotechnology*, 34(1), 207–223.  
+    * **DOI:** https://doi.org/10.4014/jmb.2309.09023
+
+16. **Demirkan, E., Kut, D., Karakaya, E., Yıldırım, I., Liaqat, F., & Khazi, M. I. (2026).** Sustainable bio-finishing of denim fabric using a novel thermostable cellulase from mutant *Bacillus subtilis* IE3 for reduced environmental impact. *International Journal of Biological Macromolecules*, 353, 151223.  
+    * **DOI:** https://doi.org/10.1016/j.ijbiomac.2026.151223
+
+### Testing & Insulation Standards
+17. **British Standards Institution (BSI). (2016).** BS EN 13163:2012+A2:2016. Thermal insulation products for buildings — Factory made expanded polystyrene (EPS) products — Specification.  
+    * **DOI:** https://doi.org/10.3403/30213963
+
+18. **British Standards Institution (BSI). (2022).** BS EN ISO 29469:2022. Thermal insulating products for building applications — Determination of compression behaviour.  
+    * **Link:** https://knowledge.bsigroup.com/products/thermal-insulating-products-for-building-applications-determination-of-compression-behaviour-4
+
+19. **ASTM International. (2023).** ASTM D1621-16(2023). Standard test method for compressive properties of rigid cellular plastics.  
+    * **Link:** https://store.astm.org/d1621-16r23.html
+
+---
+
 ## Experimental Status
 * **Status:** Ongoing laboratory trials (started December 8, 2026).  
 * **Next Update:** Quantitative biodegradation metrics, imaging notes, and statistical comparisons will be added upon completion of the current incubation run.

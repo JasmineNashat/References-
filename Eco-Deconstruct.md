@@ -67,7 +67,7 @@ Hello! Whether you're a competition judge, a scientific editor, or just curious 
    * **Why It Matters:** Motivates a future functional-unit LCA for **Eco-Deconstruct** once biodegradation ratios are quantified (different species and application scope).
 
 ### Research Gap Addressed
-Existing studies examine *Pleurotus*–*Bacillus* interactions in liquid-media pollutant degradation, cultivation yield, or biocontrol—or test *P. ostreatus* on textiles without bacterial synergy. **Eco-Deconstruct** tests **six *P. ostreatus* : *B. subtilis* ratios** specifically for **70/30 poly-cotton biodegradation**.
+Existing studies examine Pleurotus–Bacillus interactions in liquid-media pollutant degradation, cultivation yield, or biocontrol—or test P. ostreatus on textiles without bacterial synergy, largely without quantifying the resulting material's functional performance. Eco-Deconstruct tests six P. ostreatus : B. subtilis ratios across varying textile/blend ratios for biodegradation and evaluates the resulting mycelium composite across both degradation and application-relevant properties (water absorption, acoustic attenuation, and light blocking) benchmarked against size-matched foam (polystyrene) controls.
 
 ---
 

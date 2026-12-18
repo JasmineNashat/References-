@@ -1,0 +1,76 @@
+# References
+Hello! Whether you're a competition judge, a scientific editor, or just curious about my work, you're very welcome here. This repository collects the key references and sources of inspiration behind Eco-Deconstruct. Have fun exploring as I did while researching and building my projects!
+
+# Eco-Deconstruct: Synergistic Biodegradation of Poly-Cotton Textiles Using *Pleurotus ostreatus* and *Bacillus subtilis*
+
+**Researcher:** Jasmine Ahmed Mohamed Nashat  
+**Competition:** ISEF Assiut 2027 (Environmental Engineering)  
+**School:** El-Tahrir Language School, Assiut, Egypt  
+**Research Center:** Prof. Dr. Abdel-Aal Hassan Moubasher Mycological Center, Assiut University  
+**Academic Supervision:** Dr. Samar Ahmed Khalaf | Prof. Dr. Ahmed Mohamed Moharram (Late)
+
+> **In Memoriam:** Dedicated to the memory of **Prof. Dr. Ahmed Mohamed Moharram**, former Head of the Prof. Dr. Abdel-Aal Hassan Moubasher Mycological Center, under whose leadership and guidance this research began. May he rest in peace.
+
+---
+
+## Project Overview
+
+**Eco-Deconstruct** investigates the optimal biological ratio of the white-rot fungus ***Pleurotus ostreatus*** and the bacterium ***Bacillus subtilis*** for biodegrading **70% cotton / 30% polyester (poly-cotton)** blended fabric. Six experimental ratios are tested on 1×1 cm fabric samples in a shaker incubator to evaluate fungal–bacterial synergy and identify any concentration threshold where competition or antagonism emerges.
+
+---
+
+## Literature Foundation & Research Gap
+
+1. **Purnomo et al. (2017) — *Journal of Microbiology and Biotechnology***  
+   * **Title:** Evaluation of the Synergistic Effect of Mixed Cultures of White-Rot Fungus *Pleurotus ostreatus* and Biosurfactant-Producing Bacteria on DDT Biodegradation  
+   * **DOI / Link:** https://doi.org/10.4014/jmb.1701.01073  
+   * **Key Takeaway:** Directly tested *P. ostreatus* with *B. subtilis* in biodegradation. Degradation shifted from ~19.34% (*P. ostreatus* alone) to ~43.00% at 5 mL *B. subtilis*, but dropped to ~8.46% at 10 mL due to competition and antifungal biosurfactant metabolites.  
+   * **Why It Matters:** Demonstrates concentration-dependent synergy vs. antagonism, scientifically justifying our **six experimental ratios**.
+
+2. **Wang et al. (2026) — *bioRxiv* (Preprint)**  
+   * **Title:** Effect of Mushroom-Bacteria Co-culture on Mushroom Growth and Antimicrobial Properties  
+   * **Link:** https://share.google/3ca5xjgu7Ho4euPaD  
+   * **Key Takeaway:** Co-culturing *P. ostreatus* directly with *B. subtilis* boosted oyster mushroom growth and altered antimicrobial properties.  
+   * **Why It Matters:** Supports positive compatibility between our exact two organisms (*cited transparently as a preprint*).
+
+3. **Salehi Molkabadi et al. (2026) — *Fungal Biology* (ScienceDirect)**  
+   * **Title:** Synergistic bacterial co-inoculation boosts yield, physiology, and nutritional quality of king oyster mushroom (*Pleurotus eryngii*)  
+   * **Link:** https://share.google/RQyfW5mXgMKVvOlrr  
+   * **Key Takeaway:** Bacterial co-inoculation including *B. subtilis* (ICMP 368) improved biological efficiency (+18.18% over control, reaching 89.61%) and metabolic activity within *Pleurotus* with no morphological abnormalities.  
+   * **Why It Matters:** Provides recent peer-reviewed evidence for beneficial *Pleurotus*–bacteria synergy.
+
+4. **IJBB Systematic Review — Phosphorus-Solubilizing Bacteria in *P. ostreatus* Cultivation**  
+   * **Title:** Function of Phosphorus-Solubilizing Bacteria in Nutrient Mobilization and Pathogen Suppression (*Trichoderma* spp.) during *Pleurotus ostreatus* Cultivation: A Systematic Review  
+   * **Link:** https://share.google/zSinp73hzUVTkZH4J  
+   * **Key Takeaway:** Reviews nutrient mobilization and pathogen suppression mechanisms supporting *P. ostreatus* during cultivation.  
+   * **Why It Matters:** Reinforces the ecological rationale for compatible bacterial co-inoculants.
+
+5. **Sangosanya & Pistofidou (2024) — *Research Directions: Biotechnology Design* (Open Access)**  
+   * **Title:** Textile and food waste biodegradation for the production of composite mycelium materials using *Pleurotus ostreatus*  
+   * **DOI:** https://doi.org/10.1017/btd.2024.26  
+   * **Share Link:** https://share.google/u4SQigrzmplhlIdww  
+   * **Key Takeaway:** Showed *P. ostreatus* colonizes denim/cellulosic textiles (including alone) and synthetic-rich blends with food/coffee waste, using qualitative assessment rather than quantitative degradation metrics or bacterial synergy.  
+   * **Why It Matters:** Connects *P. ostreatus* to textile waste while highlighting the lack of quantitative co-inoculated **70/30 poly-cotton** studies.
+
+6. **Saini et al. (2024) — *Mycology* (Open Access)**  
+   * **Title:** Textile residue-based mycelium biocomposites from *Pleurotus ostreatus*  
+   * **DOI:** https://doi.org/10.1080/21501203.2023.2278308  
+   * **Full Article Link:** https://share.google/2W8NFqyOLPwIYLiaj  
+   * **Key Takeaway:** Grown *P. ostreatus* on separate cotton and polyester textile residues with nutrient supplementation; reported 1–5% dry mass loss after 105 °C deactivation, 80–90% water-activity reduction, FTIR/SEM evidence of hyphal binding, and compressive strength of 100–270 kPa (overlapping the 69–400 kPa polystyrene range cited in the paper).  
+   * **Why It Matters:** Supplies characterization benchmarks (dry mass, water activity, FTIR, SEM, compression) and sets realistic framing around foam/polystyrene comparisons.
+
+7. **Wildman et al. (2026) — *Scientific Reports* (Open Access)**  
+   * **Title:** Comparing substrates for mycelium-based composite insulation materials with thermal and environmental assessment  
+   * **DOI:** https://doi.org/10.1038/s41598-026-48045-w  
+   * **Share Link:** https://share.google/JgDy54VmyLXyzVoUg  
+   * **Key Takeaway:** Evaluated *Lentinus tigrinus* insulation composites across five lignocellulosic substrates using thermal conductivity (ASTM C518) and cradle-to-gate LCA (EN 15804).  
+   * **Why It Matters:** Motivates a future functional-unit LCA for **Eco-Deconstruct** once biodegradation ratios are quantified (different species and application scope).
+
+### Research Gap Addressed
+Existing studies examine *Pleurotus*–*Bacillus* interactions in liquid-media pollutant degradation, cultivation yield, or biocontrol—or test *P. ostreatus* on textiles without bacterial synergy. **Eco-Deconstruct** tests **six *P. ostreatus* : *B. subtilis* ratios** specifically for **70/30 poly-cotton biodegradation**.
+
+---
+
+## Experimental Status
+* **Status:** Ongoing laboratory trials (started December 8, 2026).  
+* **Next Update:** Quantitative biodegradation metrics, imaging notes, and statistical comparisons will be added upon completion of the current incubation run.
